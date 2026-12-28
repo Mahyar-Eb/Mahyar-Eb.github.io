@@ -13,7 +13,7 @@ permalink: /Research/
 ---
 #### **Publications**
 - **"Harnessing Artificial Intelligence: Impact of AI Adoption on Bank Loan Performance",** with Hugh H. Kim.
-Accepted at Management Science.
+*Accepted at Management Science.*
  
 Abstract: This paper examines the impact of AI adoption on bank loan performance, focusing on non-performing loans (NPLs). Using a human capital-based measure of AI implementation and an instrumental variable approach, we find that AI adoption reduces NPL ratios. The effect is stronger in banks with greater human interaction, suggesting complementarity between AI and human judgment. Gains are limited for banks with complex, commercially oriented portfolios, reflecting AI's limitations in handling non-standardized data. Banks with lower cost efficiency also face challenges in realizing AI’s potential. Our findings offer insights into how institutional characteristics influence AI’s effectiveness in supporting financial stability.
 #### **Working Papers**
